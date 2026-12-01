@@ -1,4 +1,4 @@
-versionCode=28
-versionName=4.6
+versionCode=29
+versionName=4.7
 url=https://gh-proxy.com/https://github.com/fuyikun6666-beep/aiime/releases/latest/download/ai-ime.apk
-notes=4.6：展开候选面板改为 3 列、字号 15sp、长候选可换行两行；候选条仍可左右滑
+notes=4.7：修复更新时下载报 HTTP 416（缓存旧安装包导致续传错位）；现在先核对缓存包版本，不对就删掉重下；断点续传和下载后自检保留
