@@ -1,4 +1,4 @@
-versionCode=16
-versionName=3.4
+versionCode=17
+versionName=3.5
 url=https://gh-proxy.com/https://github.com/fuyikun6666-beep/aiime/releases/latest/download/ai-ime.apk
-notes=3.4：内置更新器＋离线语音＋ü修复
+notes=3.5：联想词库扩容（sw 出上午等常用词）、候选数 16→40
