@@ -1,4 +1,4 @@
-versionCode=21
-versionName=3.9
+versionCode=22
+versionName=4.0
 url=https://gh-proxy.com/https://github.com/fuyikun6666-beep/aiime/releases/latest/download/ai-ime.apk
-notes=3.9：AI 面板可直接点选改字、ü 键位修正（女 nv、怒 nu、略 lve、虐 nve）
+notes=4.0：用户词频自适应、语音流式+自动标点、ü 回归全绿
