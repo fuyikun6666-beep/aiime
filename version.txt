@@ -1,4 +1,4 @@
-versionCode=27
-versionName=4.5
+versionCode=28
+versionName=4.6
 url=https://gh-proxy.com/https://github.com/fuyikun6666-beep/aiime/releases/latest/download/ai-ime.apk
-notes=4.5：下载改为断点续传；下完先校验（字节数/能否解析/包名/版本号），不完整就不拉安装器，只提示再试一次
+notes=4.6：展开候选面板改为 3 列、字号 15sp、长候选可换行两行；候选条仍可左右滑
