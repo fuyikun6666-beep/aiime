@@ -1,4 +1,4 @@
-versionCode=20
-versionName=3.8
+versionCode=21
+versionName=3.9
 url=https://gh-proxy.com/https://github.com/fuyikun6666-beep/aiime/releases/latest/download/ai-ime.apk
-notes=3.8：AI 面板问题框可编辑，u/ü 重新核对
+notes=3.9：AI 面板可直接点选改字、ü 键位修正（女 nv、怒 nu、略 lve、虐 nve）
