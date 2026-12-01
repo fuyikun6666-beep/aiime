@@ -1,4 +1,4 @@
-versionCode=18
-versionName=3.6
+versionCode=19
+versionName=3.7
 url=https://gh-proxy.com/https://github.com/fuyikun6666-beep/aiime/releases/latest/download/ai-ime.apk
-notes=3.6：候选展开可用、语音结果不再按词断句
+notes=3.7：新增 240 个新词热词（抖音/快手/小红书/词元/大模型…）
