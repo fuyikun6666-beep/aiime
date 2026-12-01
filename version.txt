@@ -1,4 +1,4 @@
-versionCode=23
-versionName=4.1
+versionCode=24
+versionName=4.2
 url=https://gh-proxy.com/https://github.com/fuyikun6666-beep/aiime/releases/latest/download/ai-ime.apk
-notes=4.1：ü 全键位（j/q/x/y 后也能用 v）、候选过滤+字词搭配打分；4.0 起支持词频自适应、语音流式标点
+notes=4.2：新增语料级搭配表（2/3/4 字搭配，8.9 万句语料），拼凑候选按真实用词频率打分，剔除生造组合；回归 37 项全过
