@@ -1,4 +1,4 @@
-versionCode=25
-versionName=4.3
+versionCode=26
+versionName=4.4
 url=https://gh-proxy.com/https://github.com/fuyikun6666-beep/aiime/releases/latest/download/ai-ime.apk
-notes=4.3：补 6 万条常用词（yichu 能出「溢出」等）；一进 App 自动提示新版本，可点「现在更新」或「暂不更新」；回归 37 项全绿
+notes=4.4：候选条可左右滑动、候选上限提到 120、可选词更丰富
