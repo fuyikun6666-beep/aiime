@@ -1,4 +1,4 @@
 versionCode=33
 versionName=4.11
-url=https://gh-proxy.com/https://github.com/fuyikun6666-beep/aiime/releases/latest/download/ai-ime.apk
+url=https://gh-proxy.org/https://github.com/fuyikun6666-beep/aiime/releases/latest/download/ai-ime.apk
 notes=4.11：设置里能一键切换外观——Gboard 风（大圆角、留白足、按下轻微缩放）和经典 v4.10（原样深灰蓝、紧凑）；顺手修了切主题要收起键盘才生效的问题
