@@ -1,4 +1,4 @@
-﻿versionCode=34
+versionCode=34
 versionName=4.12
 url=https://gh-proxy.org/https://github.com/fuyikun6666-beep/aiime/releases/latest/download/ai-ime.apk
 notes=4.12：英文连点两下 ⇧ 锁定大写；按键震动（设置里可关）；更新下载支持多线路自动换源，代理挂了也能下
