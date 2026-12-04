@@ -1,4 +1,4 @@
-versionCode=30
-versionName=4.8
+versionCode=31
+versionName=4.9
 url=https://gh-proxy.com/https://github.com/fuyikun6666-beep/aiime/releases/latest/download/ai-ime.apk
-notes=4.8：底排加「切换」键（语音右边），点一下弹出系统输入法选择器，可切到别的键盘或切回本输入法
+notes=4.9：单字候选扩到每音节 60 个（xi 能翻到「习」，xizi 出「习字」）
